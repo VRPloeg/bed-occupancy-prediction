@@ -1,0 +1,35 @@
+[project]
+name = "bed-occupancy-prediction"
+version = "0.1.0"
+description = ""
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Victor R. Ploeg", email = "v.r.ploeg@utwente.nl" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "joblib>=1.5.3",
+    "lifelines>=0.30.0",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.4",
+    "pandas==2.2.3",
+    "scikit-learn>=1.8.0",
+    "scipy>=1.17.1",
+    "seaborn>=0.13.2",
+]
+
+[build-system]
+requires = ["uv_build >= 0.10.10, <= 0.11.6"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.6.0",
+]
+
+[tool.ruff]
+line-length = 160
+
+[tool.isort]
+profile = "black"
