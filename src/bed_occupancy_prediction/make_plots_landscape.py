@@ -1,6 +1,6 @@
 __author__ = "Victor R. Ploeg"
 __email__ = "v.r.ploeg@utwente.nl"
-__version__ = "02-12-2026"
+__version__ = "10-12-2026"
 
 from typing import Union
 
@@ -74,7 +74,7 @@ def make_plots(
     - Historical and predicted bed occupancy at the ICU including confidence bounds
     """
     sns.set_theme(style="whitegrid")
-    fig, axes = plt.subplots(3, 4, figsize=(32, 18))
+    fig, axes = plt.subplots(2, 3, figsize=(32, 18))
     fig.suptitle("COVID-19 Hospital Prediction Dashboard", fontsize=18)
 
     # PLOT 1: New admissions to hospital
