@@ -1,6 +1,6 @@
 __author__ = "Victor R. Ploeg"
 __email__ = "v.r.ploeg@utwente.nl"
-__version__ = "02-12-2026"
+__version__ = "10-12-2026"
 
 import json
 from typing import Literal
@@ -42,7 +42,7 @@ def main(
     input_fp = PATH_INPUTS / input_fn
 
     datasets = create_datasets(csv_data=input_fp, language=language)
-    pred_date = pd.to_datetime(datasets["datetime_pred"])
+    pred_date = pd.to_datetime(datasets["datetime_pred"]).normalize()
 
     inflow = predict_inflow(
         df_new_admissions=datasets["df_new_admittances"], number_of_days=number_of_days, scenarios=scenario, datetime_pred=datasets["datetime_pred"]
