@@ -109,7 +109,11 @@ flowchart TD
 
 - `make_plots`
   
-  Based on the outputs of the other modules in the package, this creates visualizations of the forecasts, LoS distribution, Kaplan-Meier estimates and inflow. 
+  Based on the outputs of the other modules in the package, this creates visualizations of the forecasts and LoS distribution. 
+
+- `make_plots_landscape`
+  
+  Based on the outputs of the other modules in the package, this creates more elaborate visualizations of the forecasts, LoS distribution, Kaplan-Meier estimates and inflow. 
 
 - `main`
 
