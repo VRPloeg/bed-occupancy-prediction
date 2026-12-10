@@ -9,7 +9,7 @@ import pandas as pd
 
 from bed_occupancy_prediction.create_datasets import create_datasets
 from bed_occupancy_prediction.get_system_information import get_system_information
-from bed_occupancy_prediction.make_plots_landscape import make_plots
+from bed_occupancy_prediction.make_plots import make_plots
 from bed_occupancy_prediction.perform_simulation_study import (
     perform_simulation_study,
 )
